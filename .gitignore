@@ -1,0 +1,25 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# Visual Studio / VS Code
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build artifacts
+*/build/
+*/bin/
+*/obj/
+
+# Workspace files
+*.code-workspace
+
+# Git LFS placeholder (if used)
+.gitattributes
+
+# ignore local workspace folder (but we want to import the folder named workspace_1.18.1)
+# keep explicit pattern for common IDE workspace settings
+workplace.settings/

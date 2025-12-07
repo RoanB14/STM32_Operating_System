@@ -1,0 +1,8 @@
+../Core/Src/kernel.c:19:11:allocateNewStack	2
+../Core/Src/kernel.c:31:6:osCreateThread	2
+../Core/Src/kernel.c:62:6:osCreateThreadWithDeadline	2
+../Core/Src/kernel.c:93:6:osKernelInitialize	1
+../Core/Src/kernel.c:102:6:osKernelStart	1
+../Core/Src/kernel.c:106:6:SVC_Handler_Main	6
+../Core/Src/kernel.c:141:7:osSched	1
+../Core/Src/kernel.c:151:7:osYield	1

@@ -1,0 +1,29 @@
+15:24:36 **** Incremental Build of configuration Debug for project firstProject ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F401xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:95:3: warning: implicit declaration of function 'strcpy' [-Wimplicit-function-declaration]
+   95 |   strcpy(Ahnaf.first_name, "Ahnaf");
+      |   ^~~~~~
+../Core/Src/main.c:22:1: note: include '<string.h>' or provide a declaration of 'strcpy'
+   21 | #include "kernel.h"
+  +++ |+#include <string.h>
+   22 | #include<stdio.h>
+../Core/Src/main.c:95:3: warning: incompatible implicit declaration of built-in function 'strcpy' [-Wbuiltin-declaration-mismatch]
+   95 |   strcpy(Ahnaf.first_name, "Ahnaf");
+      |   ^~~~~~
+../Core/Src/main.c:95:3: note: include '<string.h>' or provide a declaration of 'strcpy'
+arm-none-eabi-gcc -o "firstProject.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\roanb\STM32CubeIDE\workspace_1.18.1\firstProject\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="firstProject.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: firstProject.elf
+ 
+arm-none-eabi-size  firstProject.elf 
+arm-none-eabi-objdump -h -S firstProject.elf  > "firstProject.list"
+   text	   data	    bss	    dec	    hex	filename
+  14432	    108	   2252	  16792	   4198	firstProject.elf
+Finished building: default.size.stdout
+ 
+Finished building: firstProject.list
+ 
+
+15:24:41 Build Finished. 0 errors, 2 warnings. (took 5s.39ms)
+
